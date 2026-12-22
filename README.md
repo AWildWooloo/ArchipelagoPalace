@@ -6,14 +6,14 @@ This repository has two parts that you need together:
 
 - **The mod** (`archipelago.zip`) goes into the game's `mods` folder.
 - **The APWorld** (`pronoun_palace.apworld`) goes into Archipelago, and is used to generate the multiworld.
+- **Optionally, The Poptracker** (`pronoun_palace_tracker.zip`) goes into Poptracker, and is use to track the game.
 
 ## Install
 
 ### The mod (Steam copy)
 
 1. Close Pronoun Palace (if its open).
-2. Unzip `archipelago.zip` into the `mods` folder next to the game, so you end up with `mods/archipelago/mod.json`, `mod.pck` and `cache.pck`. The usual place is `C:\SteamLibrary\steamapps\common\Pronoun Palace\mods\`.
-2.1. If the mods folder does not exist, create an empty folder named `mods` in the Pronoun Palace folder.
+2. If it doesnt exist, create a `mods` folder inside of your Pronoun Palace Installation. Unzip `archipelago.zip` into the `mods` folder next to the game, so you end up with `mods/archipelago/mod.json`, `mod.pck` and `cache.pck`. The usual place is `C:\SteamLibrary\steamapps\common\Pronoun Palace\mods\`.
 3. Start the game. The bottom right corner should say it is modded.
 4. Click **Play**. The **Archipelago** button is above Leaderboards.
 
@@ -22,7 +22,7 @@ Compatibility with other mods is untested and not planned.
 ### The APWorld
 
 1. Tested with the Archipelago Launcher **0.6.8**. The options page needs 0.6.8 or newer.
-2. Put `pronoun_palace.apworld` in Archipelago's `custom_worlds` folder, or double-click it with the Archipelago Launcher.
+2. Put `pronoun_palace.apworld` in Archipelago's `custom_worlds` folder, or double-click it and open with the Archipelago Launcher.
 3. In the Launcher, open **Generate Template Options** to get a YAML, set it up (options below) and generate as usual.
 
 ## Playing
@@ -91,4 +91,24 @@ The **Apply traps** and **Tilesanity** boxes on the connection screen switch tho
 
 ## Licence
 
-Choose a licence for this repository and put it here. It covers this mod's own files. The GodotAP part stays under its own MIT licence, as above.
+MIT License
+ 
+Copyright (c) 2026 A Wild Wooloo
+ 
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+ 
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+ 
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
