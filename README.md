@@ -1,8 +1,8 @@
 # Pronoun Palace - Archipelago
 
-An [Archipelago](https://archipelago.gg) multiworld randomizer for **Pronoun Palace**. Spells, characters and tiles become items that are shuffled across the multiworld. Achievements, taking spells, bosses, shadows and wins become checks.
+An [Archipelago](https://archipelago.gg) multiworld randomizer for **Pronoun Palace**. Spells, characters and tiles become items that are shuffled across the multiworld, with Achievements, taking spells, bosses, meeting shadows and wins have become checks.
 
-This repository has two parts that you need together:
+This repository has theww parts that you need together:
 
 - **The mod** (`archipelago.zip`) goes into the game's `mods` folder.
 - **The APWorld** (`pronoun_palace.apworld`) goes into Archipelago, and is used to generate the multiworld.
@@ -10,14 +10,14 @@ This repository has two parts that you need together:
 
 ## Install
 
-### The mod (Steam copy)
+### The mod (Only tested on windows, and Steam.)
 
 1. Close Pronoun Palace (if its open).
 2. If it doesnt exist, create a `mods` folder inside of your Pronoun Palace Installation. Unzip `archipelago.zip` into the `mods` folder next to the game, so you end up with `mods/archipelago/mod.json`, `mod.pck` and `cache.pck`. The usual place is `C:\SteamLibrary\steamapps\common\Pronoun Palace\mods\`.
 3. Start the game. The bottom right corner should say it is modded.
 4. Click **Play**. The **Archipelago** button is above Leaderboards.
 
-Compatibility with other mods is untested and not planned.
+Compatibility with other mods is untested and not currently planned.
 
 ### The APWorld
 
