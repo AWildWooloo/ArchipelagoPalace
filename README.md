@@ -2,7 +2,7 @@
 
 An [Archipelago](https://archipelago.gg) multiworld randomizer for **Pronoun Palace**. Spells, characters and tiles become items that are shuffled across the multiworld, with Achievements, taking spells, bosses, meeting shadows and wins have become checks.
 
-This repository has theww parts that you need together:
+This repository has three parts that you need together:
 
 - **The mod** (`archipelago.zip`) goes into the game's `mods` folder.
 - **The APWorld** (`pronoun_palace.apworld`) goes into Archipelago, and is used to generate the multiworld.
