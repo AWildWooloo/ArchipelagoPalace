@@ -86,7 +86,7 @@ The **Apply traps** and **Tilesanity** boxes on the connection screen switch tho
 ## Credits
 
 - Archipelago client library: [GodotAP](https://github.com/EmilyV99/GodotAP) by EmilyV99, MIT licence, Copyright (c) 2024 EmilyV99. A modified copy is included in this mod. The licence text is in `GodotAP_LICENSE.txt`.
-- Pronoun Palace is made by its developer. This is an unofficial fan mod.
+- Pronoun Palace is made by Cadence Petersen and Hazel Fackle, with music and audio made by RENREN. This is an unofficial fan mod.
 - Archipelago: https://archipelago.gg
 
 ## Licence
