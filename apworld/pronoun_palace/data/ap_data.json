@@ -1,0 +1,3010 @@
+{
+	"game": "Pronoun Palace",
+	"version": 1,
+	"characters": [
+		"lexicographer",
+		"jubilist",
+		"child",
+		"fisher",
+		"addict",
+		"cryptologist",
+		"ex"
+	],
+	"secret_characters": [
+		"ex"
+	],
+	"difficulty_count": 11,
+	"bosses": [
+		"elmer",
+		"omelas",
+		"brutalist",
+		"big_sister",
+		"bammon",
+		"chimera",
+		"nobody"
+	],
+	"final_boss": "nobody",
+	"shadows": {
+		"cat": "declawed",
+		"npcs": "traffic",
+		"bottom_feeder": "filter_feeder",
+		"noppy": "soppy",
+		"people": "decedent",
+		"stoker": "broker",
+		"bookworm": "milkworm",
+		"fat_cat": "purrgeoisie",
+		"urchin": "lump",
+		"anti_sex_worker": "sex_traitor",
+		"snowball": "eightball",
+		"paddlers": "social_climbers",
+		"liquid_human": "proto_cop",
+		"freezer": "foreign_body",
+		"strawman": "housebroken",
+		"greeb": "ufo",
+		"dew_jubilist": "dew_jubajalist",
+		"xrafstar": "pseud",
+		"herarra": "juvenile",
+		"prodigy": "invalid",
+		"prole_service": "receiver",
+		"umami": "salt",
+		"rubber_animal": "pink_rubber_animal",
+		"paradigm": "copycat",
+		"new_cop": "sheriff",
+		"vampire": "parasite",
+		"age_regressor": "trauma_core"
+	},
+	"trap_candidates": [
+		"acid",
+		"bleed",
+		"bruise",
+		"cursed",
+		"poison",
+		"poop",
+		"virus",
+		"gunk",
+		"haze"
+	],
+	"items": [
+		{
+			"kind": "spell",
+			"key": "red_letter",
+			"name": "Red Letter",
+			"id": 7700000
+		},
+		{
+			"kind": "spell",
+			"key": "clown_cache",
+			"name": "Clown Cache",
+			"id": 7700001
+		},
+		{
+			"kind": "spell",
+			"key": "t_gel",
+			"name": "T Gel",
+			"id": 7700002
+		},
+		{
+			"kind": "spell",
+			"key": "corkline",
+			"name": "Corkline",
+			"id": 7700003
+		},
+		{
+			"kind": "spell",
+			"key": "dime",
+			"name": "Dime",
+			"id": 7700004
+		},
+		{
+			"kind": "spell",
+			"key": "pain_dispenser",
+			"name": "Pain Dispenser",
+			"id": 7700005
+		},
+		{
+			"kind": "spell",
+			"key": "floppy_disk",
+			"name": "Floppy Disk",
+			"id": 7700006
+		},
+		{
+			"kind": "spell",
+			"key": "praxice",
+			"name": "Praxice",
+			"id": 7700007
+		},
+		{
+			"kind": "spell",
+			"key": "damaged_goods",
+			"name": "Damaged Goods",
+			"id": 7700008
+		},
+		{
+			"kind": "spell",
+			"key": "fishing_rifle",
+			"name": "Fishing Rifle",
+			"id": 7700009
+		},
+		{
+			"kind": "spell",
+			"key": "panic_button",
+			"name": "Panic Button",
+			"id": 7700010
+		},
+		{
+			"kind": "spell",
+			"key": "centennial_bulb",
+			"name": "Centennial Bulb",
+			"id": 7700011
+		},
+		{
+			"kind": "spell",
+			"key": "gray_goo",
+			"name": "Gray Goo",
+			"id": 7700012
+		},
+		{
+			"kind": "spell",
+			"key": "dna_tweezers",
+			"name": "DNA Tweezers",
+			"id": 7700013
+		},
+		{
+			"kind": "spell",
+			"key": "perfect_metal_carapace",
+			"name": "Perfect Metal Carapace",
+			"id": 7700014
+		},
+		{
+			"kind": "spell",
+			"key": "fuel_ration",
+			"name": "Fuel Ration",
+			"id": 7700015
+		},
+		{
+			"kind": "spell",
+			"key": "lip_balm",
+			"name": "Lip Balm",
+			"id": 7700016
+		},
+		{
+			"kind": "spell",
+			"key": "mba",
+			"name": "MBA",
+			"id": 7700017
+		},
+		{
+			"kind": "spell",
+			"key": "sealed_packet",
+			"name": "Sealed Packet",
+			"id": 7700018
+		},
+		{
+			"kind": "spell",
+			"key": "jo_permit",
+			"name": "JO Permit",
+			"id": 7700019
+		},
+		{
+			"kind": "spell",
+			"key": "taffy_hook",
+			"name": "Taffy Hook",
+			"id": 7700020
+		},
+		{
+			"kind": "spell",
+			"key": "wax_stamp",
+			"name": "Wax Stamp",
+			"id": 7700021
+		},
+		{
+			"kind": "spell",
+			"key": "mood_screw",
+			"name": "Mood Screw",
+			"id": 7700022
+		},
+		{
+			"kind": "spell",
+			"key": "expired_ration",
+			"name": "Expired Ration",
+			"id": 7700023
+		},
+		{
+			"kind": "spell",
+			"key": "esp_blocker",
+			"name": "ESP Blocker",
+			"id": 7700024
+		},
+		{
+			"kind": "spell",
+			"key": "dirty_bomb",
+			"name": "Dirty Bomb",
+			"id": 7700025
+		},
+		{
+			"kind": "spell",
+			"key": "trialware",
+			"name": "Trialware",
+			"id": 7700026
+		},
+		{
+			"kind": "spell",
+			"key": "ten_horse_brush",
+			"name": "Ten Horse Brush",
+			"id": 7700027
+		},
+		{
+			"kind": "spell",
+			"key": "slaptag",
+			"name": "Slaptag",
+			"id": 7700028
+		},
+		{
+			"kind": "spell",
+			"key": "plastivore",
+			"name": "Plastivore",
+			"id": 7700029
+		},
+		{
+			"kind": "spell",
+			"key": "melange",
+			"name": "Melange",
+			"id": 7700030
+		},
+		{
+			"kind": "spell",
+			"key": "sockpuppet",
+			"name": "Sockpuppet",
+			"id": 7700031
+		},
+		{
+			"kind": "spell",
+			"key": "modern_heart",
+			"name": "Modern Heart",
+			"id": 7700032
+		},
+		{
+			"kind": "spell",
+			"key": "slashfic",
+			"name": "Slashfic",
+			"id": 7700033
+		},
+		{
+			"kind": "spell",
+			"key": "cotton_candy_tampon",
+			"name": "Cotton Candy Tampon",
+			"id": 7700034
+		},
+		{
+			"kind": "spell",
+			"key": "verification_can",
+			"name": "Verification Can",
+			"id": 7700035
+		},
+		{
+			"kind": "spell",
+			"key": "cats_cradle",
+			"name": "Cat's Cradle",
+			"id": 7700036
+		},
+		{
+			"kind": "spell",
+			"key": "gurolaga",
+			"name": "Gurolaga",
+			"id": 7700037
+		},
+		{
+			"kind": "spell",
+			"key": "rotary_dial",
+			"name": "Rotary Dial",
+			"id": 7700038
+		},
+		{
+			"kind": "spell",
+			"key": "vampire_teeth",
+			"name": "Vampire Teeth",
+			"id": 7700039
+		},
+		{
+			"kind": "spell",
+			"key": "retz",
+			"name": "Retz",
+			"id": 7700040
+		},
+		{
+			"kind": "spell",
+			"key": "girl_chunks",
+			"name": "Girl Chunks",
+			"id": 7700041
+		},
+		{
+			"kind": "spell",
+			"key": "draft_card",
+			"name": "Draft Card",
+			"id": 7700042
+		},
+		{
+			"kind": "spell",
+			"key": "domino",
+			"name": "Domino",
+			"id": 7700043
+		},
+		{
+			"kind": "spell",
+			"key": "polteroid",
+			"name": "Polteroid",
+			"id": 7700044
+		},
+		{
+			"kind": "spell",
+			"key": "nuclear_football",
+			"name": "Nuclear Football",
+			"id": 7700045
+		},
+		{
+			"kind": "spell",
+			"key": "tilde",
+			"name": "Tilde",
+			"id": 7700046
+		},
+		{
+			"kind": "spell",
+			"key": "tumor",
+			"name": "Tumor",
+			"id": 7700047
+		},
+		{
+			"kind": "spell",
+			"key": "broken_heart",
+			"name": "Broken Heart",
+			"id": 7700048
+		},
+		{
+			"kind": "spell",
+			"key": "c4",
+			"name": "C4",
+			"id": 7700049
+		},
+		{
+			"kind": "spell",
+			"key": "pentameter",
+			"name": "Pentameter",
+			"id": 7700050
+		},
+		{
+			"kind": "spell",
+			"key": "six_shooter",
+			"name": "Six Shooter",
+			"id": 7700051
+		},
+		{
+			"kind": "spell",
+			"key": "lucky_cat",
+			"name": "Lucky Cat",
+			"id": 7700052
+		},
+		{
+			"kind": "spell",
+			"key": "eight_ball",
+			"name": "Eight Ball",
+			"id": 7700053
+		},
+		{
+			"kind": "spell",
+			"key": "ice_ix",
+			"name": "Ice IX",
+			"id": 7700054
+		},
+		{
+			"kind": "spell",
+			"key": "political_compass",
+			"name": "Political Compass",
+			"id": 7700055
+		},
+		{
+			"kind": "spell",
+			"key": "red_tape",
+			"name": "Red Tape",
+			"id": 7700056
+		},
+		{
+			"kind": "spell",
+			"key": "twelve_gauge_clay",
+			"name": "Twelve Gauge Clay",
+			"id": 7700057
+		},
+		{
+			"kind": "spell",
+			"key": "sobriety_test",
+			"name": "Sobriety Test",
+			"id": 7700058
+		},
+		{
+			"kind": "spell",
+			"key": "skinner_box",
+			"name": "Skinner Box",
+			"id": 7700059
+		},
+		{
+			"kind": "base_spell",
+			"key": "letter_opener",
+			"name": "Letter Opener",
+			"character": "lexicographer",
+			"id": 7700100
+		},
+		{
+			"kind": "base_spell",
+			"key": "gift_enhancing",
+			"name": "Gift Enhancing",
+			"character": "jubilist",
+			"id": 7700101
+		},
+		{
+			"kind": "base_spell",
+			"key": "hole_punch",
+			"name": "Hole Punch",
+			"character": "child",
+			"id": 7700102
+		},
+		{
+			"kind": "base_spell",
+			"key": "fishing_rod",
+			"name": "Fishing Rod",
+			"character": "fisher",
+			"id": 7700103
+		},
+		{
+			"kind": "base_spell",
+			"key": "salt",
+			"name": "Salt",
+			"character": "addict",
+			"id": 7700104
+		},
+		{
+			"kind": "base_spell",
+			"key": "bug13",
+			"name": "Bug13",
+			"character": "cryptologist",
+			"id": 7700105
+		},
+		{
+			"kind": "base_spell",
+			"key": "wine_glass",
+			"name": "Wine Glass",
+			"character": "ex",
+			"id": 7700106
+		},
+		{
+			"kind": "special_spell",
+			"key": "warfarin",
+			"name": "Warfarin",
+			"id": 7700500
+		},
+		{
+			"kind": "special_spell",
+			"key": "type_o",
+			"name": "Type O",
+			"id": 7700501
+		},
+		{
+			"kind": "special_spell",
+			"key": "wax_letter_stamp",
+			"name": "Wax Letter Stamp",
+			"id": 7700502
+		},
+		{
+			"kind": "special_spell",
+			"key": "silver_letter_opener",
+			"name": "Silver Letter Opener",
+			"id": 7700503
+		},
+		{
+			"kind": "special_spell",
+			"key": "gift_puzzle",
+			"name": "Gift Puzzle",
+			"id": 7700504
+		},
+		{
+			"kind": "special_spell",
+			"key": "gift_defense",
+			"name": "Gift Defense",
+			"id": 7700505
+		},
+		{
+			"kind": "special_spell",
+			"key": "miracle_cache_enhancing",
+			"name": "Miracle Cache Enhancing",
+			"id": 7700506
+		},
+		{
+			"kind": "special_spell",
+			"key": "miracle_cache_puzzle",
+			"name": "Miracle Cache Puzzle",
+			"id": 7700507
+		},
+		{
+			"kind": "special_spell",
+			"key": "miracle_cache_defense",
+			"name": "Miracle Cache Defense",
+			"id": 7700508
+		},
+		{
+			"kind": "special_spell",
+			"key": "scalpel",
+			"name": "Scalpel",
+			"id": 7700509
+		},
+		{
+			"kind": "special_spell",
+			"key": "reinforced_fishing_rod",
+			"name": "Reinforced Fishing Rod",
+			"id": 7700510
+		},
+		{
+			"kind": "special_spell",
+			"key": "salt_and_pepper",
+			"name": "Salt And Pepper",
+			"id": 7700511
+		},
+		{
+			"kind": "special_spell",
+			"key": "inf13",
+			"name": "Inf13",
+			"id": 7700512
+		},
+		{
+			"kind": "special_spell",
+			"key": "wine_bottle",
+			"name": "Wine Bottle",
+			"id": 7700513
+		},
+		{
+			"kind": "special_spell",
+			"key": "red_stained_letter",
+			"name": "Red Stained Letter",
+			"id": 7700514
+		},
+		{
+			"kind": "special_spell",
+			"key": "replacement_character",
+			"name": "Replacement Character",
+			"id": 7700515
+		},
+		{
+			"kind": "standard_spell",
+			"key": "ctrl",
+			"name": "Ctrl",
+			"id": 7700600
+		},
+		{
+			"kind": "standard_spell",
+			"key": "paper_shredder",
+			"name": "Paper Shredder",
+			"id": 7700601
+		},
+		{
+			"kind": "standard_spell",
+			"key": "letter_stamp",
+			"name": "Letter Stamp",
+			"id": 7700602
+		},
+		{
+			"kind": "standard_spell",
+			"key": "razor_blade",
+			"name": "Razor Blade",
+			"id": 7700603
+		},
+		{
+			"kind": "standard_spell",
+			"key": "typo",
+			"name": "Typo",
+			"id": 7700604
+		},
+		{
+			"kind": "standard_spell",
+			"key": "backspace",
+			"name": "Backspace",
+			"id": 7700605
+		},
+		{
+			"kind": "standard_spell",
+			"key": "board_shear",
+			"name": "Board Shear",
+			"id": 7700606
+		},
+		{
+			"kind": "standard_spell",
+			"key": "shift_cipher",
+			"name": "Shift Cipher",
+			"id": 7700607
+		},
+		{
+			"kind": "standard_spell",
+			"key": "snow",
+			"name": "Snow",
+			"id": 7700608
+		},
+		{
+			"kind": "standard_spell",
+			"key": "caps_lock",
+			"name": "Caps Lock",
+			"id": 7700609
+		},
+		{
+			"kind": "standard_spell",
+			"key": "stapler",
+			"name": "Stapler",
+			"id": 7700610
+		},
+		{
+			"kind": "standard_spell",
+			"key": "girl_pills",
+			"name": "Girl Pills",
+			"id": 7700611
+		},
+		{
+			"kind": "standard_spell",
+			"key": "victory_whiskey",
+			"name": "Victory Whiskey",
+			"id": 7700612
+		},
+		{
+			"kind": "standard_spell",
+			"key": "sorghum_pink",
+			"name": "Sorghum Pink",
+			"id": 7700613
+		},
+		{
+			"kind": "standard_spell",
+			"key": "first_aid",
+			"name": "First Aid",
+			"id": 7700614
+		},
+		{
+			"kind": "standard_spell",
+			"key": "eye_drops",
+			"name": "Eye Drops",
+			"id": 7700615
+		},
+		{
+			"kind": "standard_spell",
+			"key": "party_rose",
+			"name": "Party Rose",
+			"id": 7700616
+		},
+		{
+			"kind": "standard_spell",
+			"key": "nightstick",
+			"name": "Nightstick",
+			"id": 7700617
+		},
+		{
+			"kind": "standard_spell",
+			"key": "shift",
+			"name": "Shift",
+			"id": 7700618
+		},
+		{
+			"kind": "standard_spell",
+			"key": "photocopier",
+			"name": "Photocopier",
+			"id": 7700619
+		},
+		{
+			"kind": "standard_spell",
+			"key": "cigarette",
+			"name": "Cigarette",
+			"id": 7700620
+		},
+		{
+			"kind": "standard_spell",
+			"key": "cigarette_butt",
+			"name": "Cigarette Butt",
+			"id": 7700621
+		},
+		{
+			"kind": "standard_spell",
+			"key": "pliers",
+			"name": "Pliers",
+			"id": 7700622
+		},
+		{
+			"kind": "standard_spell",
+			"key": "candy_cigarette",
+			"name": "Candy Cigarette",
+			"id": 7700623
+		},
+		{
+			"kind": "standard_spell",
+			"key": "two_point_leading",
+			"name": "Two Point Leading",
+			"id": 7700624
+		},
+		{
+			"kind": "standard_spell",
+			"key": "party_ration",
+			"name": "Party Ration",
+			"id": 7700625
+		},
+		{
+			"kind": "standard_spell",
+			"key": "bug_spray",
+			"name": "Bug Spray",
+			"id": 7700626
+		},
+		{
+			"kind": "standard_spell",
+			"key": "fake_id",
+			"name": "Fake ID",
+			"id": 7700627
+		},
+		{
+			"kind": "standard_spell",
+			"key": "code_switch",
+			"name": "Code Switch",
+			"id": 7700628
+		},
+		{
+			"kind": "standard_spell",
+			"key": "ingsock",
+			"name": "Ingsock",
+			"id": 7700629
+		},
+		{
+			"kind": "standard_spell",
+			"key": "lidocaine",
+			"name": "Lidocaine",
+			"id": 7700630
+		},
+		{
+			"kind": "standard_spell",
+			"key": "hundred_cow_lead",
+			"name": "Hundred Cow Lead",
+			"id": 7700631
+		},
+		{
+			"kind": "standard_spell",
+			"key": "clover",
+			"name": "Clover",
+			"id": 7700632
+		},
+		{
+			"kind": "standard_spell",
+			"key": "fingerprints",
+			"name": "Fingerprints",
+			"id": 7700633
+		},
+		{
+			"kind": "standard_spell",
+			"key": "heat_suppressants",
+			"name": "Heat Suppressants",
+			"id": 7700634
+		},
+		{
+			"kind": "standard_spell",
+			"key": "victory_pudding",
+			"name": "Victory Pudding",
+			"id": 7700635
+		},
+		{
+			"kind": "standard_spell",
+			"key": "social_contagion",
+			"name": "Social Contagion",
+			"id": 7700636
+		},
+		{
+			"kind": "standard_spell",
+			"key": "player_piano",
+			"name": "Player Piano",
+			"id": 7700637
+		},
+		{
+			"kind": "standard_spell",
+			"key": "register",
+			"name": "Register",
+			"id": 7700638
+		},
+		{
+			"kind": "standard_spell",
+			"key": "queue_ticket",
+			"name": "Queue Ticket",
+			"id": 7700639
+		},
+		{
+			"kind": "standard_spell",
+			"key": "majority_report",
+			"name": "Majority Report",
+			"id": 7700640
+		},
+		{
+			"kind": "standard_spell",
+			"key": "pawn",
+			"name": "Pawn",
+			"id": 7700641
+		},
+		{
+			"kind": "standard_spell",
+			"key": "patient_zero",
+			"name": "Patient Zero",
+			"id": 7700642
+		},
+		{
+			"kind": "standard_spell",
+			"key": "fingernail",
+			"name": "Fingernail",
+			"id": 7700643
+		},
+		{
+			"kind": "character",
+			"key": "child",
+			"name": "Child (Character)",
+			"achievement": "unlock_child",
+			"id": 7700700
+		},
+		{
+			"kind": "character",
+			"key": "jubilist",
+			"name": "Jubilist (Character)",
+			"achievement": "unlock_jubilist",
+			"id": 7700701
+		},
+		{
+			"kind": "character",
+			"key": "fisher",
+			"name": "Fisher (Character)",
+			"achievement": "unlock_fisher",
+			"id": 7700702
+		},
+		{
+			"kind": "character",
+			"key": "addict",
+			"name": "Addict (Character)",
+			"achievement": "unlock_addict",
+			"id": 7700703
+		},
+		{
+			"kind": "character",
+			"key": "cryptologist",
+			"name": "Cryptologist (Character)",
+			"achievement": "unlock_cryptologist",
+			"id": 7700704
+		},
+		{
+			"kind": "character",
+			"key": "ex",
+			"name": "Hidden Character (Character)",
+			"achievement": "unlock_ex",
+			"id": 7700705
+		},
+		{
+			"kind": "character",
+			"key": "lexicographer",
+			"name": "Lexicographer (Character)",
+			"achievement": "",
+			"id": 7700706
+		},
+		{
+			"kind": "tile",
+			"key": "plastic",
+			"name": "Plastic Tiles",
+			"id": 7700200
+		},
+		{
+			"kind": "tile",
+			"key": "crit",
+			"name": "Crit Tiles",
+			"id": 7700201
+		},
+		{
+			"kind": "tile",
+			"key": "spicy",
+			"name": "Spicy Tiles",
+			"id": 7700202
+		},
+		{
+			"kind": "tile",
+			"key": "coal",
+			"name": "Coal Tiles",
+			"id": 7700203
+		},
+		{
+			"kind": "tile",
+			"key": "ash",
+			"name": "Ash Tiles",
+			"id": 7700204
+		},
+		{
+			"kind": "tile",
+			"key": "frozen",
+			"name": "Frozen Tiles",
+			"id": 7700205
+		},
+		{
+			"kind": "tile",
+			"key": "linked",
+			"name": "Linked Tiles",
+			"id": 7700206
+		},
+		{
+			"kind": "tile",
+			"key": "gay",
+			"name": "Gay Tiles",
+			"id": 7700207
+		},
+		{
+			"kind": "tile",
+			"key": "candy",
+			"name": "Candy Tiles",
+			"id": 7700208
+		},
+		{
+			"kind": "tile",
+			"key": "bomb",
+			"name": "Bomb Tiles",
+			"id": 7700209
+		},
+		{
+			"kind": "tile",
+			"key": "enhanced",
+			"name": "Enhanced Tiles",
+			"id": 7700210
+		},
+		{
+			"kind": "tile",
+			"key": "money",
+			"name": "Money Tiles",
+			"id": 7700211
+		},
+		{
+			"kind": "tile",
+			"key": "eternal",
+			"name": "Eternal Tiles",
+			"id": 7700212
+		},
+		{
+			"kind": "tile",
+			"key": "rad",
+			"name": "Rad Tiles",
+			"id": 7700213
+		},
+		{
+			"kind": "tile",
+			"key": "ghost",
+			"name": "Ghost Tiles",
+			"id": 7700214
+		},
+		{
+			"kind": "tile",
+			"key": "volt",
+			"name": "Volt Tiles",
+			"id": 7700215
+		},
+		{
+			"kind": "tile",
+			"key": "jelly",
+			"name": "Jelly Tiles",
+			"id": 7700216
+		},
+		{
+			"kind": "tile",
+			"key": "hole",
+			"name": "Hole Tiles",
+			"id": 7700217
+		},
+		{
+			"kind": "tile",
+			"key": "screw",
+			"name": "Screw Tiles",
+			"id": 7700218
+		},
+		{
+			"kind": "tile",
+			"key": "period",
+			"name": "Period Tiles",
+			"id": 7700219
+		},
+		{
+			"kind": "tile",
+			"key": "capital",
+			"name": "Capital Tiles",
+			"id": 7700220
+		},
+		{
+			"kind": "tile",
+			"key": "mystery",
+			"name": "Mystery Tiles",
+			"id": 7700221
+		},
+		{
+			"kind": "tile",
+			"key": "dice",
+			"name": "Dice Tiles",
+			"id": 7700222
+		},
+		{
+			"kind": "trap",
+			"key": "acid",
+			"name": "Acid Trap",
+			"id": 7700300
+		},
+		{
+			"kind": "trap",
+			"key": "bleed",
+			"name": "Bleed Trap",
+			"id": 7700301
+		},
+		{
+			"kind": "trap",
+			"key": "bruise",
+			"name": "Bruise Trap",
+			"id": 7700302
+		},
+		{
+			"kind": "trap",
+			"key": "cursed",
+			"name": "Cursed Trap",
+			"id": 7700303
+		},
+		{
+			"kind": "trap",
+			"key": "poison",
+			"name": "Poison Trap",
+			"id": 7700304
+		},
+		{
+			"kind": "trap",
+			"key": "poop",
+			"name": "Poop Trap",
+			"id": 7700305
+		},
+		{
+			"kind": "trap",
+			"key": "virus",
+			"name": "Virus Trap",
+			"id": 7700306
+		},
+		{
+			"kind": "trap",
+			"key": "gunk",
+			"name": "Gunk Trap",
+			"id": 7700307
+		},
+		{
+			"kind": "trap",
+			"key": "haze",
+			"name": "Haze Trap",
+			"id": 7700308
+		},
+		{
+			"kind": "filler",
+			"key": "small_heal",
+			"name": "Small Heal",
+			"id": 7700400
+		}
+	],
+	"locations": [
+		{
+			"kind": "achievement",
+			"key": "unlock_child",
+			"name": "Achievement: Unlock the Child",
+			"id": 7800000
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_jubilist",
+			"name": "Achievement: Unlock the Jubilist",
+			"id": 7800001
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_fisher",
+			"name": "Achievement: Unlock the Fisher",
+			"id": 7800002
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_addict",
+			"name": "Achievement: Unlock the Addict",
+			"id": 7800003
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_cryptologist",
+			"name": "Achievement: Unlock the Cryptologist",
+			"id": 7800004
+		},
+		{
+			"kind": "achievement",
+			"key": "first_run",
+			"name": "Achievement: First Run",
+			"id": 7800005
+		},
+		{
+			"kind": "achievement",
+			"key": "quality_of_life_adjustment",
+			"name": "Achievement: Quality of Life Adjustment",
+			"id": 7800006
+		},
+		{
+			"kind": "achievement",
+			"key": "linguistic_drift",
+			"name": "Achievement: Linguistic Drift",
+			"id": 7800007
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_act_1_champions",
+			"name": "Achievement: Act 1 Champions",
+			"id": 7800008
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_act_2_champions",
+			"name": "Achievement: Act 2 Champions",
+			"id": 7800009
+		},
+		{
+			"kind": "achievement",
+			"key": "unlock_act_3_champions",
+			"name": "Achievement: Act 3 Champions",
+			"id": 7800010
+		},
+		{
+			"kind": "achievement",
+			"key": "read_full_phonebook",
+			"name": "Achievement: Read the Full Phonebook",
+			"id": 7800011
+		},
+		{
+			"kind": "achievement",
+			"key": "good",
+			"name": "Achievement: Good",
+			"id": 7800012
+		},
+		{
+			"kind": "achievement",
+			"key": "plusgood",
+			"name": "Achievement: Plusgood",
+			"id": 7800013
+		},
+		{
+			"kind": "achievement",
+			"key": "doubleplusgood",
+			"name": "Achievement: Doubleplusgood",
+			"id": 7800014
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "red_letter",
+			"name": "Unlock Red Letter",
+			"id": 7800100
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "clown_cache",
+			"name": "Unlock Clown Cache",
+			"id": 7800101
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "t_gel",
+			"name": "Unlock T Gel",
+			"id": 7800102
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "corkline",
+			"name": "Unlock Corkline",
+			"id": 7800103
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "dime",
+			"name": "Unlock Dime",
+			"id": 7800104
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "pain_dispenser",
+			"name": "Unlock Pain Dispenser",
+			"id": 7800105
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "floppy_disk",
+			"name": "Unlock Floppy Disk",
+			"id": 7800106
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "praxice",
+			"name": "Unlock Praxice",
+			"id": 7800107
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "damaged_goods",
+			"name": "Unlock Damaged Goods",
+			"id": 7800108
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "fishing_rifle",
+			"name": "Unlock Fishing Rifle",
+			"id": 7800109
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "panic_button",
+			"name": "Unlock Panic Button",
+			"id": 7800110
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "centennial_bulb",
+			"name": "Unlock Centennial Bulb",
+			"id": 7800111
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "gray_goo",
+			"name": "Unlock Gray Goo",
+			"id": 7800112
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "dna_tweezers",
+			"name": "Unlock DNA Tweezers",
+			"id": 7800113
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "perfect_metal_carapace",
+			"name": "Unlock Perfect Metal Carapace",
+			"id": 7800114
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "fuel_ration",
+			"name": "Unlock Fuel Ration",
+			"id": 7800115
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "lip_balm",
+			"name": "Unlock Lip Balm",
+			"id": 7800116
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "mba",
+			"name": "Unlock MBA",
+			"id": 7800117
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "sealed_packet",
+			"name": "Unlock Sealed Packet",
+			"id": 7800118
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "jo_permit",
+			"name": "Unlock JO Permit",
+			"id": 7800119
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "taffy_hook",
+			"name": "Unlock Taffy Hook",
+			"id": 7800120
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "wax_stamp",
+			"name": "Unlock Wax Stamp",
+			"id": 7800121
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "mood_screw",
+			"name": "Unlock Mood Screw",
+			"id": 7800122
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "expired_ration",
+			"name": "Unlock Expired Ration",
+			"id": 7800123
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "esp_blocker",
+			"name": "Unlock ESP Blocker",
+			"id": 7800124
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "dirty_bomb",
+			"name": "Unlock Dirty Bomb",
+			"id": 7800125
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "trialware",
+			"name": "Unlock Trialware",
+			"id": 7800126
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "ten_horse_brush",
+			"name": "Unlock Ten Horse Brush",
+			"id": 7800127
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "slaptag",
+			"name": "Unlock Slaptag",
+			"id": 7800128
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "plastivore",
+			"name": "Unlock Plastivore",
+			"id": 7800129
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "melange",
+			"name": "Unlock Melange",
+			"id": 7800130
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "sockpuppet",
+			"name": "Unlock Sockpuppet",
+			"id": 7800131
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "modern_heart",
+			"name": "Unlock Modern Heart",
+			"id": 7800132
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "slashfic",
+			"name": "Unlock Slashfic",
+			"id": 7800133
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "cotton_candy_tampon",
+			"name": "Unlock Cotton Candy Tampon",
+			"id": 7800134
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "verification_can",
+			"name": "Unlock Verification Can",
+			"id": 7800135
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "cats_cradle",
+			"name": "Unlock Cat's Cradle",
+			"id": 7800136
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "gurolaga",
+			"name": "Unlock Gurolaga",
+			"id": 7800137
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "rotary_dial",
+			"name": "Unlock Rotary Dial",
+			"id": 7800138
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "vampire_teeth",
+			"name": "Unlock Vampire Teeth",
+			"id": 7800139
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "retz",
+			"name": "Unlock Retz",
+			"id": 7800140
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "girl_chunks",
+			"name": "Unlock Girl Chunks",
+			"id": 7800141
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "draft_card",
+			"name": "Unlock Draft Card",
+			"id": 7800142
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "domino",
+			"name": "Unlock Domino",
+			"id": 7800143
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "polteroid",
+			"name": "Unlock Polteroid",
+			"id": 7800144
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "nuclear_football",
+			"name": "Unlock Nuclear Football",
+			"id": 7800145
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "tilde",
+			"name": "Unlock Tilde",
+			"id": 7800146
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "tumor",
+			"name": "Unlock Tumor",
+			"id": 7800147
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "broken_heart",
+			"name": "Unlock Broken Heart",
+			"id": 7800148
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "c4",
+			"name": "Unlock C4",
+			"id": 7800149
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "pentameter",
+			"name": "Unlock Pentameter",
+			"id": 7800150
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "six_shooter",
+			"name": "Unlock Six Shooter",
+			"id": 7800151
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "lucky_cat",
+			"name": "Unlock Lucky Cat",
+			"id": 7800152
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "eight_ball",
+			"name": "Unlock Eight Ball",
+			"id": 7800153
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "ice_ix",
+			"name": "Unlock Ice IX",
+			"id": 7800154
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "political_compass",
+			"name": "Unlock Political Compass",
+			"id": 7800155
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "red_tape",
+			"name": "Unlock Red Tape",
+			"id": 7800156
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "twelve_gauge_clay",
+			"name": "Unlock Twelve Gauge Clay",
+			"id": 7800157
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "sobriety_test",
+			"name": "Unlock Sobriety Test",
+			"id": 7800158
+		},
+		{
+			"kind": "spell_unlock",
+			"key": "skinner_box",
+			"name": "Unlock Skinner Box",
+			"id": 7800159
+		},
+		{
+			"kind": "spell_take",
+			"key": "red_letter",
+			"name": "Take Red Letter",
+			"id": 7800200
+		},
+		{
+			"kind": "spell_take",
+			"key": "clown_cache",
+			"name": "Take Clown Cache",
+			"id": 7800201
+		},
+		{
+			"kind": "spell_take",
+			"key": "t_gel",
+			"name": "Take T Gel",
+			"id": 7800202
+		},
+		{
+			"kind": "spell_take",
+			"key": "corkline",
+			"name": "Take Corkline",
+			"id": 7800203
+		},
+		{
+			"kind": "spell_take",
+			"key": "dime",
+			"name": "Take Dime",
+			"id": 7800204
+		},
+		{
+			"kind": "spell_take",
+			"key": "pain_dispenser",
+			"name": "Take Pain Dispenser",
+			"id": 7800205
+		},
+		{
+			"kind": "spell_take",
+			"key": "floppy_disk",
+			"name": "Take Floppy Disk",
+			"id": 7800206
+		},
+		{
+			"kind": "spell_take",
+			"key": "praxice",
+			"name": "Take Praxice",
+			"id": 7800207
+		},
+		{
+			"kind": "spell_take",
+			"key": "damaged_goods",
+			"name": "Take Damaged Goods",
+			"id": 7800208
+		},
+		{
+			"kind": "spell_take",
+			"key": "fishing_rifle",
+			"name": "Take Fishing Rifle",
+			"id": 7800209
+		},
+		{
+			"kind": "spell_take",
+			"key": "panic_button",
+			"name": "Take Panic Button",
+			"id": 7800210
+		},
+		{
+			"kind": "spell_take",
+			"key": "centennial_bulb",
+			"name": "Take Centennial Bulb",
+			"id": 7800211
+		},
+		{
+			"kind": "spell_take",
+			"key": "gray_goo",
+			"name": "Take Gray Goo",
+			"id": 7800212
+		},
+		{
+			"kind": "spell_take",
+			"key": "dna_tweezers",
+			"name": "Take DNA Tweezers",
+			"id": 7800213
+		},
+		{
+			"kind": "spell_take",
+			"key": "perfect_metal_carapace",
+			"name": "Take Perfect Metal Carapace",
+			"id": 7800214
+		},
+		{
+			"kind": "spell_take",
+			"key": "fuel_ration",
+			"name": "Take Fuel Ration",
+			"id": 7800215
+		},
+		{
+			"kind": "spell_take",
+			"key": "lip_balm",
+			"name": "Take Lip Balm",
+			"id": 7800216
+		},
+		{
+			"kind": "spell_take",
+			"key": "mba",
+			"name": "Take MBA",
+			"id": 7800217
+		},
+		{
+			"kind": "spell_take",
+			"key": "sealed_packet",
+			"name": "Take Sealed Packet",
+			"id": 7800218
+		},
+		{
+			"kind": "spell_take",
+			"key": "jo_permit",
+			"name": "Take JO Permit",
+			"id": 7800219
+		},
+		{
+			"kind": "spell_take",
+			"key": "taffy_hook",
+			"name": "Take Taffy Hook",
+			"id": 7800220
+		},
+		{
+			"kind": "spell_take",
+			"key": "wax_stamp",
+			"name": "Take Wax Stamp",
+			"id": 7800221
+		},
+		{
+			"kind": "spell_take",
+			"key": "mood_screw",
+			"name": "Take Mood Screw",
+			"id": 7800222
+		},
+		{
+			"kind": "spell_take",
+			"key": "expired_ration",
+			"name": "Take Expired Ration",
+			"id": 7800223
+		},
+		{
+			"kind": "spell_take",
+			"key": "esp_blocker",
+			"name": "Take ESP Blocker",
+			"id": 7800224
+		},
+		{
+			"kind": "spell_take",
+			"key": "dirty_bomb",
+			"name": "Take Dirty Bomb",
+			"id": 7800225
+		},
+		{
+			"kind": "spell_take",
+			"key": "trialware",
+			"name": "Take Trialware",
+			"id": 7800226
+		},
+		{
+			"kind": "spell_take",
+			"key": "ten_horse_brush",
+			"name": "Take Ten Horse Brush",
+			"id": 7800227
+		},
+		{
+			"kind": "spell_take",
+			"key": "slaptag",
+			"name": "Take Slaptag",
+			"id": 7800228
+		},
+		{
+			"kind": "spell_take",
+			"key": "plastivore",
+			"name": "Take Plastivore",
+			"id": 7800229
+		},
+		{
+			"kind": "spell_take",
+			"key": "melange",
+			"name": "Take Melange",
+			"id": 7800230
+		},
+		{
+			"kind": "spell_take",
+			"key": "sockpuppet",
+			"name": "Take Sockpuppet",
+			"id": 7800231
+		},
+		{
+			"kind": "spell_take",
+			"key": "modern_heart",
+			"name": "Take Modern Heart",
+			"id": 7800232
+		},
+		{
+			"kind": "spell_take",
+			"key": "slashfic",
+			"name": "Take Slashfic",
+			"id": 7800233
+		},
+		{
+			"kind": "spell_take",
+			"key": "cotton_candy_tampon",
+			"name": "Take Cotton Candy Tampon",
+			"id": 7800234
+		},
+		{
+			"kind": "spell_take",
+			"key": "verification_can",
+			"name": "Take Verification Can",
+			"id": 7800235
+		},
+		{
+			"kind": "spell_take",
+			"key": "cats_cradle",
+			"name": "Take Cat's Cradle",
+			"id": 7800236
+		},
+		{
+			"kind": "spell_take",
+			"key": "gurolaga",
+			"name": "Take Gurolaga",
+			"id": 7800237
+		},
+		{
+			"kind": "spell_take",
+			"key": "rotary_dial",
+			"name": "Take Rotary Dial",
+			"id": 7800238
+		},
+		{
+			"kind": "spell_take",
+			"key": "vampire_teeth",
+			"name": "Take Vampire Teeth",
+			"id": 7800239
+		},
+		{
+			"kind": "spell_take",
+			"key": "retz",
+			"name": "Take Retz",
+			"id": 7800240
+		},
+		{
+			"kind": "spell_take",
+			"key": "girl_chunks",
+			"name": "Take Girl Chunks",
+			"id": 7800241
+		},
+		{
+			"kind": "spell_take",
+			"key": "draft_card",
+			"name": "Take Draft Card",
+			"id": 7800242
+		},
+		{
+			"kind": "spell_take",
+			"key": "domino",
+			"name": "Take Domino",
+			"id": 7800243
+		},
+		{
+			"kind": "spell_take",
+			"key": "polteroid",
+			"name": "Take Polteroid",
+			"id": 7800244
+		},
+		{
+			"kind": "spell_take",
+			"key": "nuclear_football",
+			"name": "Take Nuclear Football",
+			"id": 7800245
+		},
+		{
+			"kind": "spell_take",
+			"key": "tilde",
+			"name": "Take Tilde",
+			"id": 7800246
+		},
+		{
+			"kind": "spell_take",
+			"key": "tumor",
+			"name": "Take Tumor",
+			"id": 7800247
+		},
+		{
+			"kind": "spell_take",
+			"key": "broken_heart",
+			"name": "Take Broken Heart",
+			"id": 7800248
+		},
+		{
+			"kind": "spell_take",
+			"key": "c4",
+			"name": "Take C4",
+			"id": 7800249
+		},
+		{
+			"kind": "spell_take",
+			"key": "pentameter",
+			"name": "Take Pentameter",
+			"id": 7800250
+		},
+		{
+			"kind": "spell_take",
+			"key": "six_shooter",
+			"name": "Take Six Shooter",
+			"id": 7800251
+		},
+		{
+			"kind": "spell_take",
+			"key": "lucky_cat",
+			"name": "Take Lucky Cat",
+			"id": 7800252
+		},
+		{
+			"kind": "spell_take",
+			"key": "eight_ball",
+			"name": "Take Eight Ball",
+			"id": 7800253
+		},
+		{
+			"kind": "spell_take",
+			"key": "ice_ix",
+			"name": "Take Ice IX",
+			"id": 7800254
+		},
+		{
+			"kind": "spell_take",
+			"key": "political_compass",
+			"name": "Take Political Compass",
+			"id": 7800255
+		},
+		{
+			"kind": "spell_take",
+			"key": "red_tape",
+			"name": "Take Red Tape",
+			"id": 7800256
+		},
+		{
+			"kind": "spell_take",
+			"key": "twelve_gauge_clay",
+			"name": "Take Twelve Gauge Clay",
+			"id": 7800257
+		},
+		{
+			"kind": "spell_take",
+			"key": "sobriety_test",
+			"name": "Take Sobriety Test",
+			"id": 7800258
+		},
+		{
+			"kind": "spell_take",
+			"key": "skinner_box",
+			"name": "Take Skinner Box",
+			"id": 7800259
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:0",
+			"name": "Beat a Run as Lexicographer (Clearance 0)",
+			"character": "lexicographer",
+			"difficulty": 0,
+			"secret": false,
+			"id": 7800300
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:1",
+			"name": "Beat a Run as Lexicographer (Clearance 1)",
+			"character": "lexicographer",
+			"difficulty": 1,
+			"secret": false,
+			"id": 7800301
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:2",
+			"name": "Beat a Run as Lexicographer (Clearance 2)",
+			"character": "lexicographer",
+			"difficulty": 2,
+			"secret": false,
+			"id": 7800302
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:3",
+			"name": "Beat a Run as Lexicographer (Clearance 3)",
+			"character": "lexicographer",
+			"difficulty": 3,
+			"secret": false,
+			"id": 7800303
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:4",
+			"name": "Beat a Run as Lexicographer (Clearance 4)",
+			"character": "lexicographer",
+			"difficulty": 4,
+			"secret": false,
+			"id": 7800304
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:5",
+			"name": "Beat a Run as Lexicographer (Clearance 5)",
+			"character": "lexicographer",
+			"difficulty": 5,
+			"secret": false,
+			"id": 7800305
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:6",
+			"name": "Beat a Run as Lexicographer (Clearance 6)",
+			"character": "lexicographer",
+			"difficulty": 6,
+			"secret": false,
+			"id": 7800306
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:7",
+			"name": "Beat a Run as Lexicographer (Clearance 7)",
+			"character": "lexicographer",
+			"difficulty": 7,
+			"secret": false,
+			"id": 7800307
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:8",
+			"name": "Beat a Run as Lexicographer (Clearance 8)",
+			"character": "lexicographer",
+			"difficulty": 8,
+			"secret": false,
+			"id": 7800308
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:9",
+			"name": "Beat a Run as Lexicographer (Clearance 9)",
+			"character": "lexicographer",
+			"difficulty": 9,
+			"secret": false,
+			"id": 7800309
+		},
+		{
+			"kind": "char_win",
+			"key": "lexicographer:10",
+			"name": "Beat a Run as Lexicographer (Clearance 10)",
+			"character": "lexicographer",
+			"difficulty": 10,
+			"secret": false,
+			"id": 7800310
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:0",
+			"name": "Beat a Run as Jubilist (Clearance 0)",
+			"character": "jubilist",
+			"difficulty": 0,
+			"secret": false,
+			"id": 7800311
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:1",
+			"name": "Beat a Run as Jubilist (Clearance 1)",
+			"character": "jubilist",
+			"difficulty": 1,
+			"secret": false,
+			"id": 7800312
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:2",
+			"name": "Beat a Run as Jubilist (Clearance 2)",
+			"character": "jubilist",
+			"difficulty": 2,
+			"secret": false,
+			"id": 7800313
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:3",
+			"name": "Beat a Run as Jubilist (Clearance 3)",
+			"character": "jubilist",
+			"difficulty": 3,
+			"secret": false,
+			"id": 7800314
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:4",
+			"name": "Beat a Run as Jubilist (Clearance 4)",
+			"character": "jubilist",
+			"difficulty": 4,
+			"secret": false,
+			"id": 7800315
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:5",
+			"name": "Beat a Run as Jubilist (Clearance 5)",
+			"character": "jubilist",
+			"difficulty": 5,
+			"secret": false,
+			"id": 7800316
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:6",
+			"name": "Beat a Run as Jubilist (Clearance 6)",
+			"character": "jubilist",
+			"difficulty": 6,
+			"secret": false,
+			"id": 7800317
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:7",
+			"name": "Beat a Run as Jubilist (Clearance 7)",
+			"character": "jubilist",
+			"difficulty": 7,
+			"secret": false,
+			"id": 7800318
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:8",
+			"name": "Beat a Run as Jubilist (Clearance 8)",
+			"character": "jubilist",
+			"difficulty": 8,
+			"secret": false,
+			"id": 7800319
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:9",
+			"name": "Beat a Run as Jubilist (Clearance 9)",
+			"character": "jubilist",
+			"difficulty": 9,
+			"secret": false,
+			"id": 7800320
+		},
+		{
+			"kind": "char_win",
+			"key": "jubilist:10",
+			"name": "Beat a Run as Jubilist (Clearance 10)",
+			"character": "jubilist",
+			"difficulty": 10,
+			"secret": false,
+			"id": 7800321
+		},
+		{
+			"kind": "char_win",
+			"key": "child:0",
+			"name": "Beat a Run as Child (Clearance 0)",
+			"character": "child",
+			"difficulty": 0,
+			"secret": false,
+			"id": 7800322
+		},
+		{
+			"kind": "char_win",
+			"key": "child:1",
+			"name": "Beat a Run as Child (Clearance 1)",
+			"character": "child",
+			"difficulty": 1,
+			"secret": false,
+			"id": 7800323
+		},
+		{
+			"kind": "char_win",
+			"key": "child:2",
+			"name": "Beat a Run as Child (Clearance 2)",
+			"character": "child",
+			"difficulty": 2,
+			"secret": false,
+			"id": 7800324
+		},
+		{
+			"kind": "char_win",
+			"key": "child:3",
+			"name": "Beat a Run as Child (Clearance 3)",
+			"character": "child",
+			"difficulty": 3,
+			"secret": false,
+			"id": 7800325
+		},
+		{
+			"kind": "char_win",
+			"key": "child:4",
+			"name": "Beat a Run as Child (Clearance 4)",
+			"character": "child",
+			"difficulty": 4,
+			"secret": false,
+			"id": 7800326
+		},
+		{
+			"kind": "char_win",
+			"key": "child:5",
+			"name": "Beat a Run as Child (Clearance 5)",
+			"character": "child",
+			"difficulty": 5,
+			"secret": false,
+			"id": 7800327
+		},
+		{
+			"kind": "char_win",
+			"key": "child:6",
+			"name": "Beat a Run as Child (Clearance 6)",
+			"character": "child",
+			"difficulty": 6,
+			"secret": false,
+			"id": 7800328
+		},
+		{
+			"kind": "char_win",
+			"key": "child:7",
+			"name": "Beat a Run as Child (Clearance 7)",
+			"character": "child",
+			"difficulty": 7,
+			"secret": false,
+			"id": 7800329
+		},
+		{
+			"kind": "char_win",
+			"key": "child:8",
+			"name": "Beat a Run as Child (Clearance 8)",
+			"character": "child",
+			"difficulty": 8,
+			"secret": false,
+			"id": 7800330
+		},
+		{
+			"kind": "char_win",
+			"key": "child:9",
+			"name": "Beat a Run as Child (Clearance 9)",
+			"character": "child",
+			"difficulty": 9,
+			"secret": false,
+			"id": 7800331
+		},
+		{
+			"kind": "char_win",
+			"key": "child:10",
+			"name": "Beat a Run as Child (Clearance 10)",
+			"character": "child",
+			"difficulty": 10,
+			"secret": false,
+			"id": 7800332
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:0",
+			"name": "Beat a Run as Fisher (Clearance 0)",
+			"character": "fisher",
+			"difficulty": 0,
+			"secret": false,
+			"id": 7800333
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:1",
+			"name": "Beat a Run as Fisher (Clearance 1)",
+			"character": "fisher",
+			"difficulty": 1,
+			"secret": false,
+			"id": 7800334
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:2",
+			"name": "Beat a Run as Fisher (Clearance 2)",
+			"character": "fisher",
+			"difficulty": 2,
+			"secret": false,
+			"id": 7800335
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:3",
+			"name": "Beat a Run as Fisher (Clearance 3)",
+			"character": "fisher",
+			"difficulty": 3,
+			"secret": false,
+			"id": 7800336
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:4",
+			"name": "Beat a Run as Fisher (Clearance 4)",
+			"character": "fisher",
+			"difficulty": 4,
+			"secret": false,
+			"id": 7800337
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:5",
+			"name": "Beat a Run as Fisher (Clearance 5)",
+			"character": "fisher",
+			"difficulty": 5,
+			"secret": false,
+			"id": 7800338
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:6",
+			"name": "Beat a Run as Fisher (Clearance 6)",
+			"character": "fisher",
+			"difficulty": 6,
+			"secret": false,
+			"id": 7800339
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:7",
+			"name": "Beat a Run as Fisher (Clearance 7)",
+			"character": "fisher",
+			"difficulty": 7,
+			"secret": false,
+			"id": 7800340
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:8",
+			"name": "Beat a Run as Fisher (Clearance 8)",
+			"character": "fisher",
+			"difficulty": 8,
+			"secret": false,
+			"id": 7800341
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:9",
+			"name": "Beat a Run as Fisher (Clearance 9)",
+			"character": "fisher",
+			"difficulty": 9,
+			"secret": false,
+			"id": 7800342
+		},
+		{
+			"kind": "char_win",
+			"key": "fisher:10",
+			"name": "Beat a Run as Fisher (Clearance 10)",
+			"character": "fisher",
+			"difficulty": 10,
+			"secret": false,
+			"id": 7800343
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:0",
+			"name": "Beat a Run as Addict (Clearance 0)",
+			"character": "addict",
+			"difficulty": 0,
+			"secret": false,
+			"id": 7800344
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:1",
+			"name": "Beat a Run as Addict (Clearance 1)",
+			"character": "addict",
+			"difficulty": 1,
+			"secret": false,
+			"id": 7800345
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:2",
+			"name": "Beat a Run as Addict (Clearance 2)",
+			"character": "addict",
+			"difficulty": 2,
+			"secret": false,
+			"id": 7800346
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:3",
+			"name": "Beat a Run as Addict (Clearance 3)",
+			"character": "addict",
+			"difficulty": 3,
+			"secret": false,
+			"id": 7800347
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:4",
+			"name": "Beat a Run as Addict (Clearance 4)",
+			"character": "addict",
+			"difficulty": 4,
+			"secret": false,
+			"id": 7800348
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:5",
+			"name": "Beat a Run as Addict (Clearance 5)",
+			"character": "addict",
+			"difficulty": 5,
+			"secret": false,
+			"id": 7800349
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:6",
+			"name": "Beat a Run as Addict (Clearance 6)",
+			"character": "addict",
+			"difficulty": 6,
+			"secret": false,
+			"id": 7800350
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:7",
+			"name": "Beat a Run as Addict (Clearance 7)",
+			"character": "addict",
+			"difficulty": 7,
+			"secret": false,
+			"id": 7800351
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:8",
+			"name": "Beat a Run as Addict (Clearance 8)",
+			"character": "addict",
+			"difficulty": 8,
+			"secret": false,
+			"id": 7800352
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:9",
+			"name": "Beat a Run as Addict (Clearance 9)",
+			"character": "addict",
+			"difficulty": 9,
+			"secret": false,
+			"id": 7800353
+		},
+		{
+			"kind": "char_win",
+			"key": "addict:10",
+			"name": "Beat a Run as Addict (Clearance 10)",
+			"character": "addict",
+			"difficulty": 10,
+			"secret": false,
+			"id": 7800354
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:0",
+			"name": "Beat a Run as Cryptologist (Clearance 0)",
+			"character": "cryptologist",
+			"difficulty": 0,
+			"secret": false,
+			"id": 7800355
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:1",
+			"name": "Beat a Run as Cryptologist (Clearance 1)",
+			"character": "cryptologist",
+			"difficulty": 1,
+			"secret": false,
+			"id": 7800356
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:2",
+			"name": "Beat a Run as Cryptologist (Clearance 2)",
+			"character": "cryptologist",
+			"difficulty": 2,
+			"secret": false,
+			"id": 7800357
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:3",
+			"name": "Beat a Run as Cryptologist (Clearance 3)",
+			"character": "cryptologist",
+			"difficulty": 3,
+			"secret": false,
+			"id": 7800358
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:4",
+			"name": "Beat a Run as Cryptologist (Clearance 4)",
+			"character": "cryptologist",
+			"difficulty": 4,
+			"secret": false,
+			"id": 7800359
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:5",
+			"name": "Beat a Run as Cryptologist (Clearance 5)",
+			"character": "cryptologist",
+			"difficulty": 5,
+			"secret": false,
+			"id": 7800360
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:6",
+			"name": "Beat a Run as Cryptologist (Clearance 6)",
+			"character": "cryptologist",
+			"difficulty": 6,
+			"secret": false,
+			"id": 7800361
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:7",
+			"name": "Beat a Run as Cryptologist (Clearance 7)",
+			"character": "cryptologist",
+			"difficulty": 7,
+			"secret": false,
+			"id": 7800362
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:8",
+			"name": "Beat a Run as Cryptologist (Clearance 8)",
+			"character": "cryptologist",
+			"difficulty": 8,
+			"secret": false,
+			"id": 7800363
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:9",
+			"name": "Beat a Run as Cryptologist (Clearance 9)",
+			"character": "cryptologist",
+			"difficulty": 9,
+			"secret": false,
+			"id": 7800364
+		},
+		{
+			"kind": "char_win",
+			"key": "cryptologist:10",
+			"name": "Beat a Run as Cryptologist (Clearance 10)",
+			"character": "cryptologist",
+			"difficulty": 10,
+			"secret": false,
+			"id": 7800365
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:0",
+			"name": "Beat a Run as the Hidden Character (Clearance 0)",
+			"character": "ex",
+			"difficulty": 0,
+			"secret": true,
+			"id": 7800366
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:1",
+			"name": "Beat a Run as the Hidden Character (Clearance 1)",
+			"character": "ex",
+			"difficulty": 1,
+			"secret": true,
+			"id": 7800367
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:2",
+			"name": "Beat a Run as the Hidden Character (Clearance 2)",
+			"character": "ex",
+			"difficulty": 2,
+			"secret": true,
+			"id": 7800368
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:3",
+			"name": "Beat a Run as the Hidden Character (Clearance 3)",
+			"character": "ex",
+			"difficulty": 3,
+			"secret": true,
+			"id": 7800369
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:4",
+			"name": "Beat a Run as the Hidden Character (Clearance 4)",
+			"character": "ex",
+			"difficulty": 4,
+			"secret": true,
+			"id": 7800370
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:5",
+			"name": "Beat a Run as the Hidden Character (Clearance 5)",
+			"character": "ex",
+			"difficulty": 5,
+			"secret": true,
+			"id": 7800371
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:6",
+			"name": "Beat a Run as the Hidden Character (Clearance 6)",
+			"character": "ex",
+			"difficulty": 6,
+			"secret": true,
+			"id": 7800372
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:7",
+			"name": "Beat a Run as the Hidden Character (Clearance 7)",
+			"character": "ex",
+			"difficulty": 7,
+			"secret": true,
+			"id": 7800373
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:8",
+			"name": "Beat a Run as the Hidden Character (Clearance 8)",
+			"character": "ex",
+			"difficulty": 8,
+			"secret": true,
+			"id": 7800374
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:9",
+			"name": "Beat a Run as the Hidden Character (Clearance 9)",
+			"character": "ex",
+			"difficulty": 9,
+			"secret": true,
+			"id": 7800375
+		},
+		{
+			"kind": "char_win",
+			"key": "ex:10",
+			"name": "Beat a Run as the Hidden Character (Clearance 10)",
+			"character": "ex",
+			"difficulty": 10,
+			"secret": true,
+			"id": 7800376
+		},
+		{
+			"kind": "boss",
+			"key": "elmer",
+			"name": "Defeat Elmer",
+			"id": 7800500
+		},
+		{
+			"kind": "boss",
+			"key": "omelas",
+			"name": "Defeat Omelas",
+			"id": 7800504
+		},
+		{
+			"kind": "boss",
+			"key": "brutalist",
+			"name": "Defeat the Brutalist",
+			"id": 7800501
+		},
+		{
+			"kind": "boss",
+			"key": "big_sister",
+			"name": "Defeat Big Sister",
+			"id": 7800505
+		},
+		{
+			"kind": "boss",
+			"key": "bammon",
+			"name": "Defeat Bammon",
+			"id": 7800502
+		},
+		{
+			"kind": "boss",
+			"key": "chimera",
+			"name": "Defeat Chimera",
+			"id": 7800506
+		},
+		{
+			"kind": "boss",
+			"key": "nobody",
+			"name": "Defeat Nobody",
+			"id": 7800503
+		},
+		{
+			"kind": "shadow_met",
+			"key": "cat",
+			"name": "Meet the Shadow of Cat",
+			"shadow": "declawed",
+			"id": 7800600
+		},
+		{
+			"kind": "shadow_met",
+			"key": "npcs",
+			"name": "Meet the Shadow of NPCs",
+			"shadow": "traffic",
+			"id": 7800601
+		},
+		{
+			"kind": "shadow_met",
+			"key": "bottom_feeder",
+			"name": "Meet the Shadow of Bottom Feeder",
+			"shadow": "filter_feeder",
+			"id": 7800602
+		},
+		{
+			"kind": "shadow_met",
+			"key": "noppy",
+			"name": "Meet the Shadow of Noppy",
+			"shadow": "soppy",
+			"id": 7800603
+		},
+		{
+			"kind": "shadow_met",
+			"key": "people",
+			"name": "Meet the Shadow of People",
+			"shadow": "decedent",
+			"id": 7800604
+		},
+		{
+			"kind": "shadow_met",
+			"key": "stoker",
+			"name": "Meet the Shadow of Stoker",
+			"shadow": "broker",
+			"id": 7800605
+		},
+		{
+			"kind": "shadow_met",
+			"key": "bookworm",
+			"name": "Meet the Shadow of Bookworm",
+			"shadow": "milkworm",
+			"id": 7800606
+		},
+		{
+			"kind": "shadow_met",
+			"key": "fat_cat",
+			"name": "Meet the Shadow of Fat Cat",
+			"shadow": "purrgeoisie",
+			"id": 7800607
+		},
+		{
+			"kind": "shadow_met",
+			"key": "urchin",
+			"name": "Meet the Shadow of Urchin",
+			"shadow": "lump",
+			"id": 7800608
+		},
+		{
+			"kind": "shadow_met",
+			"key": "anti_sex_worker",
+			"name": "Meet the Shadow of Anti Sex Worker",
+			"shadow": "sex_traitor",
+			"id": 7800609
+		},
+		{
+			"kind": "shadow_met",
+			"key": "snowball",
+			"name": "Meet the Shadow of Snowball",
+			"shadow": "eightball",
+			"id": 7800610
+		},
+		{
+			"kind": "shadow_met",
+			"key": "paddlers",
+			"name": "Meet the Shadow of Paddlers",
+			"shadow": "social_climbers",
+			"id": 7800611
+		},
+		{
+			"kind": "shadow_met",
+			"key": "liquid_human",
+			"name": "Meet the Shadow of Liquid Human",
+			"shadow": "proto_cop",
+			"id": 7800612
+		},
+		{
+			"kind": "shadow_met",
+			"key": "freezer",
+			"name": "Meet the Shadow of Freezer",
+			"shadow": "foreign_body",
+			"id": 7800613
+		},
+		{
+			"kind": "shadow_met",
+			"key": "strawman",
+			"name": "Meet the Shadow of Strawman",
+			"shadow": "housebroken",
+			"id": 7800614
+		},
+		{
+			"kind": "shadow_met",
+			"key": "greeb",
+			"name": "Meet the Shadow of Greeb",
+			"shadow": "ufo",
+			"id": 7800615
+		},
+		{
+			"kind": "shadow_met",
+			"key": "dew_jubilist",
+			"name": "Meet the Shadow of Dew Jubilist",
+			"shadow": "dew_jubajalist",
+			"id": 7800616
+		},
+		{
+			"kind": "shadow_met",
+			"key": "xrafstar",
+			"name": "Meet the Shadow of Xrafstar",
+			"shadow": "pseud",
+			"id": 7800617
+		},
+		{
+			"kind": "shadow_met",
+			"key": "herarra",
+			"name": "Meet the Shadow of Herarra",
+			"shadow": "juvenile",
+			"id": 7800618
+		},
+		{
+			"kind": "shadow_met",
+			"key": "prodigy",
+			"name": "Meet the Shadow of Prodigy",
+			"shadow": "invalid",
+			"id": 7800619
+		},
+		{
+			"kind": "shadow_met",
+			"key": "prole_service",
+			"name": "Meet the Shadow of Prole Service",
+			"shadow": "receiver",
+			"id": 7800620
+		},
+		{
+			"kind": "shadow_met",
+			"key": "umami",
+			"name": "Meet the Shadow of Umami",
+			"shadow": "salt",
+			"id": 7800621
+		},
+		{
+			"kind": "shadow_met",
+			"key": "rubber_animal",
+			"name": "Meet the Shadow of Rubber Animal",
+			"shadow": "pink_rubber_animal",
+			"id": 7800622
+		},
+		{
+			"kind": "shadow_met",
+			"key": "paradigm",
+			"name": "Meet the Shadow of Paradigm",
+			"shadow": "copycat",
+			"id": 7800623
+		},
+		{
+			"kind": "shadow_met",
+			"key": "new_cop",
+			"name": "Meet the Shadow of New Cop",
+			"shadow": "sheriff",
+			"id": 7800624
+		},
+		{
+			"kind": "shadow_met",
+			"key": "vampire",
+			"name": "Meet the Shadow of Vampire",
+			"shadow": "parasite",
+			"id": 7800625
+		},
+		{
+			"kind": "shadow_met",
+			"key": "age_regressor",
+			"name": "Meet the Shadow of Age Regressor",
+			"shadow": "trauma_core",
+			"id": 7800626
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "cat",
+			"name": "Defeat the Shadow of Cat",
+			"shadow": "declawed",
+			"id": 7800700
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "npcs",
+			"name": "Defeat the Shadow of NPCs",
+			"shadow": "traffic",
+			"id": 7800701
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "bottom_feeder",
+			"name": "Defeat the Shadow of Bottom Feeder",
+			"shadow": "filter_feeder",
+			"id": 7800702
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "noppy",
+			"name": "Defeat the Shadow of Noppy",
+			"shadow": "soppy",
+			"id": 7800703
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "people",
+			"name": "Defeat the Shadow of People",
+			"shadow": "decedent",
+			"id": 7800704
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "stoker",
+			"name": "Defeat the Shadow of Stoker",
+			"shadow": "broker",
+			"id": 7800705
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "bookworm",
+			"name": "Defeat the Shadow of Bookworm",
+			"shadow": "milkworm",
+			"id": 7800706
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "fat_cat",
+			"name": "Defeat the Shadow of Fat Cat",
+			"shadow": "purrgeoisie",
+			"id": 7800707
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "urchin",
+			"name": "Defeat the Shadow of Urchin",
+			"shadow": "lump",
+			"id": 7800708
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "anti_sex_worker",
+			"name": "Defeat the Shadow of Anti Sex Worker",
+			"shadow": "sex_traitor",
+			"id": 7800709
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "snowball",
+			"name": "Defeat the Shadow of Snowball",
+			"shadow": "eightball",
+			"id": 7800710
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "paddlers",
+			"name": "Defeat the Shadow of Paddlers",
+			"shadow": "social_climbers",
+			"id": 7800711
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "liquid_human",
+			"name": "Defeat the Shadow of Liquid Human",
+			"shadow": "proto_cop",
+			"id": 7800712
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "freezer",
+			"name": "Defeat the Shadow of Freezer",
+			"shadow": "foreign_body",
+			"id": 7800713
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "strawman",
+			"name": "Defeat the Shadow of Strawman",
+			"shadow": "housebroken",
+			"id": 7800714
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "greeb",
+			"name": "Defeat the Shadow of Greeb",
+			"shadow": "ufo",
+			"id": 7800715
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "dew_jubilist",
+			"name": "Defeat the Shadow of Dew Jubilist",
+			"shadow": "dew_jubajalist",
+			"id": 7800716
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "xrafstar",
+			"name": "Defeat the Shadow of Xrafstar",
+			"shadow": "pseud",
+			"id": 7800717
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "herarra",
+			"name": "Defeat the Shadow of Herarra",
+			"shadow": "juvenile",
+			"id": 7800718
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "prodigy",
+			"name": "Defeat the Shadow of Prodigy",
+			"shadow": "invalid",
+			"id": 7800719
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "prole_service",
+			"name": "Defeat the Shadow of Prole Service",
+			"shadow": "receiver",
+			"id": 7800720
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "umami",
+			"name": "Defeat the Shadow of Umami",
+			"shadow": "salt",
+			"id": 7800721
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "rubber_animal",
+			"name": "Defeat the Shadow of Rubber Animal",
+			"shadow": "pink_rubber_animal",
+			"id": 7800722
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "paradigm",
+			"name": "Defeat the Shadow of Paradigm",
+			"shadow": "copycat",
+			"id": 7800723
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "new_cop",
+			"name": "Defeat the Shadow of New Cop",
+			"shadow": "sheriff",
+			"id": 7800724
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "vampire",
+			"name": "Defeat the Shadow of Vampire",
+			"shadow": "parasite",
+			"id": 7800725
+		},
+		{
+			"kind": "shadow_beaten",
+			"key": "age_regressor",
+			"name": "Defeat the Shadow of Age Regressor",
+			"shadow": "trauma_core",
+			"id": 7800726
+		}
+	]
+}
